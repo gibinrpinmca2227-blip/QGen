@@ -45,12 +45,12 @@ if ($result->num_rows > 0) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username   = 'sachinsuresh9562@gmail.com';                     //SMTP username
-        $mail->Password   = 'xbzuiemwaajzjwob';    
+        $mail->Username   = 'username';                     //SMTP username
+        $mail->Password   = 'password';    
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
 
-        $mail->setFrom('sachinsuresh9562@gmail.com', 'QGen Team');
+        $mail->setFrom('username', 'QGen Team');
         $mail->addAddress($email, 'Joe User');
 
         $mail->isHTML(true);
